@@ -1,0 +1,44 @@
+{
+  "name": "pi-inline-images",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Atomic clipboard image placeholders and original attachment paths for Pi.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexei-ciobanu/pi-inline-images.git"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent"
+  ],
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "tsc --noEmit && biome check src test"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=1.10.0",
+    "@earendil-works/pi-tui": ">=1.10.0",
+    "typebox": "^1.3.27"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.0",
+    "@earendil-works/pi-coding-agent": "1.10.0",
+    "@earendil-works/pi-tui": "1.10.0",
+    "@types/node": "^24",
+    "typebox": "1.3.27",
+    "typescript": "^6.0.0"
+  }
+}
